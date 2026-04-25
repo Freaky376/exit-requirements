@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Official Exit Requirements Portal v1.0</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <audio id="bgMusic" src="background_music.mp3" loop preload="auto" playsinline></audio>
+  <main class="app">
+    <section id="introScreen" class="card">
+      <div id="dustLayer" class="dust-layer" aria-hidden="true"></div>
+      <div id="lightningLayer" class="lightning-layer" aria-hidden="true"></div>
+      <p class="version-badge">v1.0</p>
+      <h1>Official Exit Requirements Portal</h1>
+
+      <div id="landingPrelude" class="landing-prelude">
+        <p class="intro-lead">This is an official Exit Interview.</p>
+        <p>Proceed to begin the experience.</p>
+        <button id="preludeBtn" class="btn secondary" type="button">Proceed</button>
+      </div>
+
+      <div id="landingReveal" class="hidden">
+        <div class="photo-placeholder intro-anim-photo">
+          <img class="profile-photo" src="rez.jpg" alt="Rezel Sardido Perohan" />
+        </div>
+        <p class="caption intro-anim-meta">Official Exit Interview</p>
+        <p class="full-name intro-anim-meta">Rezel Sardido Perohan</p>
+
+        <div class="intro-message intro-anim-copy">
+          <p>This website is specially made for you.</p>
+          <p>To officially exit from my life, please complete the following Exit Requirements Form.</p>
+          <p>Kindly answer the questions honestly and responsibly.</p>
+        </div>
+
+        <p class="warning">
+          ⚠️ Failure to answer may result in permanent bad luck.<br />
+        </p>
+
+        <div class="intro-actions intro-anim-cta">
+          <button id="startBtn" class="btn primary" type="button">Proceed to Exit Requirements</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="questionScreen" class="card hidden">
+      <p class="step-indicator">Question <span id="stepCount">1</span> of <span id="totalQuestions">1</span></p>
+      <h2 id="questionTitle"></h2>
+      <p id="questionSubtitle" class="question-subtitle"></p>
+      <div id="questionBody" class="question-body"></div>
+      <div class="actions">
+        <button id="nextBtn" class="btn primary">Next</button>
+      </div>
+    </section>
+
+    <section id="endingScreen" class="card hidden">
+      <h2 class="dramatic-title">Final Exit Requirement</h2>
+      <p>Before you officially exit... one last and very important question:</p>
+      <p class="final-question">Do you miss me? 🥲</p>
+
+      <div id="finalButtons" class="final-buttons">
+        <button id="yesBtn" class="btn success">✅ Yes</button>
+        <button id="noBtn" class="btn danger">❌ No</button>
+      </div>
+      <p id="finalMessage" class="final-message" aria-live="polite"></p>
+
+      <div id="yesResultBox" class="result-overlay hidden" aria-live="polite">
+        <div class="result-card">
+          <h3>🎉 Congratulations!</h3>
+          <p>Since you miss me, exit interview has been fail.</p>
+          <p class="result-subtext">Now chat this person and say you miss him:</p>
+          <div class="result-actions">
+            <a
+              id="openChatLink"
+              class="btn primary result-link-btn"
+              href="https://web.facebook.com/jhon.bucio.18/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Proceed to Open Chat
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
